@@ -41,9 +41,6 @@ p {
   color: #334645;
 }
 
-/* =====================
-   LINKS & BUTTONS
-===================== */
 
 a {
   text-decoration: none;
@@ -61,9 +58,6 @@ button {
   border-radius: 6px;
 }
 
-/* =====================
-   HEADER & NAV
-===================== */
 
 header {
   background-color: #ffffff;
@@ -115,9 +109,6 @@ nav {
   background-color: #184b30;
 }
 
-/* =====================
-   SECTIONS
-===================== */
 
 section {
   max-width: 1200px;
@@ -129,9 +120,6 @@ section:not(#home) {
   border-top: 1px solid #e6ebe8;
 }
 
-/* =====================
-   HOME / HERO
-===================== */
 
 #home {
   padding-top: 5rem;
@@ -168,9 +156,6 @@ section:not(#home) {
   background-color: #edf3ef;
 }
 
-/* =====================
-   LISTS / CONTENT BLOCKS
-===================== */
 
 section ul {
   margin-top: 1.5rem;
@@ -182,9 +167,6 @@ section li {
   color: #334645;
 }
 
-/* =====================
-   FORMS
-===================== */
 
 form {
   margin-top: 1.5rem;
@@ -225,9 +207,6 @@ form button:hover {
   background-color: #184b30;
 }
 
-/* =====================
-   LOGIN SECTION
-===================== */
 
 #login {
   background-color: #ffffff;
@@ -237,9 +216,6 @@ form button:hover {
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.04);
 }
 
-/* =====================
-   FOOTER
-===================== */
 
 footer {
   text-align: center;
@@ -250,9 +226,6 @@ footer {
   background-color: #ffffff;
 }
 
-/* =====================
-   RESPONSIVE
-===================== */
 
 @media (max-width: 768px) {
   nav {
